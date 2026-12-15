@@ -1,4 +1,11 @@
 {
-    "last-edited": "1426017329", 
-    "uuid": "452"
+    "uuid": "Mac-OS-X-Cheetah",
+    "name": "Mac OS X Cheetah",
+    "description": "Mac OS X Cheetah Aqua style for Cinnamon and GTK 3/4",
+    "version": "2.0",
+    "cinnamon-version": [
+        "6.4",
+        "6.8"
+    ],
+    "last-edited": 1797292800
 }
