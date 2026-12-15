@@ -2141,9 +2141,7 @@ border-radius: 16px;
 
 }
 
-
   */ 
-
 }
 scrollbar > range > trough > slider {
 margin: 0px;
@@ -2984,9 +2982,7 @@ background-color: #3B82D6;
 padding: 8px 12px;
 min-height: 32px;
 
-
   /* should be tall even when only containing a label */ 
-
 }
 .rich-list > row > box {
 border-spacing: 12px;
@@ -3374,9 +3370,7 @@ color: #000000;
 @include button(hover);
 
 }
-
 */ 
-
 }
 colorswatch#add-color-button:only-child {
 border-radius: 2px;
@@ -3463,9 +3457,7 @@ border-radius: 5px;
 
 }
 
-
   */ 
-
 }
 .osd .scale-popup button.flat {
 border-style: none;
@@ -3675,9 +3667,7 @@ background: #3B82D6;
 box-shadow: inset 0 0 0 1px $border_color;
 
 }
-
 */ 
-
 }
 emoji-completion-row > box {
 border-spacing: 10px;
